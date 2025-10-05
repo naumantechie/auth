@@ -8,4 +8,5 @@ This is an Auth app based on [Free Api](https://freeapi.app/) APIs where a user 
 npm i #or yarn install or pnpm i
 ```
 
-## Some App's screenshots:
+## App's screenshots:
+![screenshot-auth-app](https://github.com/user-attachments/assets/e5f4a942-4a36-4799-8462-4ecf8fd2059c)
